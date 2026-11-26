@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/1a096e90-fed5-4579-bf44-9cc5dc6ddab2?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 <p>
   <a href="">
     <img alt="npm version" src="https://badgen.net/github/commits/ahsanu123/ams/">
